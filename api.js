@@ -258,14 +258,6 @@ function startApiServer(botInstance) {
 }
 
 module.exports = { startApiServer };
-    res.json({
-        success: true,
-        status: 'alive',
-        timestamp: new Date().toISOString(),
-        uptime: process.uptime(),
-        memory: process.memoryUsage()
-    });
-});
 
 /**
  * API Status & Info
